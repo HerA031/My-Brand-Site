@@ -1,6 +1,6 @@
 import React from 'react'
-
-const SectionTitle = ({ eyebrow, title, linkText }) => {
+import Button from './Button'
+const SectionTitle = ({ eyebrow, title, linkText ,linkClass }) => {
   return (
     <div className='section-title'>
       <div>
@@ -10,7 +10,7 @@ const SectionTitle = ({ eyebrow, title, linkText }) => {
             <span key={i}>{line}</span>
           ))}
         </h2>
-        {linkText && <a href='#' className='btn'>{linkText}</a>}
+        {linkText && <Button  children={linkText} className={linkClass}/>}
       </div>
     </div>
   )
