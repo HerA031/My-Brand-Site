@@ -1,6 +1,6 @@
 import React from 'react'
 import Button from './Button'
-const SectionTitle = ({ eyebrow, title, linkText ,linkClass }) => {
+const SectionTitle = ({ eyebrow, title, linkText ,linkClass, children }) => {
   const lines = Array.isArray(title)? title:[title]
 
   return (
@@ -12,6 +12,7 @@ const SectionTitle = ({ eyebrow, title, linkText ,linkClass }) => {
             <span key={i}>{line}</span>
           ))}
         </h2>
+        {children}
         {linkText && <Button  children={linkText} className={linkClass}/>}
       </div>
     </div>

@@ -5,7 +5,8 @@
 }
 .about .desc {
     padding: 20px;
-    max-width: 50%;
+    max-width: 100%;
+    margin-bottom: 20px;
 }
 .about .stats {
     display: grid;

@@ -1,8 +1,9 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useState, Children } from 'react'
 import './About.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../../components/common/SectionTitle'
 import useInView from '../../hooks/useInView'
+import '../../../public/images/about.png'
 const GAP = 400
 
 const CountUp = ({ end, start, delay }) => {
@@ -51,22 +52,20 @@ const About = () => {
               eyebrow="ABOUT US"
               title={title}
               linkText={t('about.button')}
-            />
+            >
+              <div className="desc">
+                {desc.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
+            </SectionTitle>
           </div>
-          <div className="desc">
-            {desc.map((line) => (
-              <p key={line}>{line}</p>
-            ))}
+          <div className="about-img">
+            <img src={About} alt="HL그룹 소개" />
           </div>
         </div>
         <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef} >
-          {stats.map((item, index) => (
-            <li key={item.label} className='reveal' style={{ '--delay': `${index * GAP}ms` }}>
-              <CountUp end={item.num} start={inView} delay={index * GAP} />
-              <span className='unit'>{item.unit}</span>
-              <div className='label'>{item.label}</div>
-            </li>
-          ))}
+          
         </ul>
       </div>
     </section>
