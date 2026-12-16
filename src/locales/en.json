@@ -44,11 +44,13 @@
         ]
     },
     "about": {
-        "title": "A standard in manufacturing and technology since 1998",
-        "button": "Our History →",
+        "title": ["Innovating the Familiar,","Exploring the Unknown."],
+        "button": "On History →",
         "desc": [
-            "Starting with automotive parts machining, HANGYEOL has grown into materials, mobility, energy and digital businesses.",
-            "No matter how much we grow, our first principle stays the same: the promised quality, on the promised date."
+            "HL Group laid the foundation for Korea’s heavy industry and",
+            "continues to contribute to the advancement of digital industrial technology.",
+            "HL enriches the world by driving bold changes",
+            "in every aspect of how people live, move, and imagine."
         ],
         "stats": [
             {
@@ -78,23 +80,23 @@
         "link": "View key projects →",
         "items": [
             {
-                "name": "Materials",
+                "name": "Mobility",
                 "desc": "We compound our own rubber and plastic materials to set the base quality of every part."
             },
             {
-                "name": "Components",
+                "name": "Construction",
                 "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad."
             },
             {
-                "name": "General Trading",
+                "name": "Distribution & Logistics",
                 "desc": "Our network across 14 countries reliably connects raw materials and finished goods."
             },
             {
-                "name": "Sports Fashion",
+                "name": "Autonomous Driving",
                 "desc": "We work with global brands on footwear and apparel, from planning to production."
             },
             {
-                "name": "Chemical",
+                "name": "Robotics",
                 "desc": "We prepare for the next industry with eco-friendly materials and fine chemicals."
             }
         ]

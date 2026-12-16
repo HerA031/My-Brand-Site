@@ -3,7 +3,6 @@ import './About.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../../components/common/SectionTitle'
 import useInView from '../../hooks/useInView'
-import '../../../public/images/about.png'
 const GAP = 400
 
 const CountUp = ({ end, start, delay }) => {
@@ -61,7 +60,7 @@ const About = () => {
             </SectionTitle>
           </div>
           <div className="about-img">
-            <img src={About} alt="HL그룹 소개" />
+            <img src="/images/About.png" alt="HL그룹 소개" />
           </div>
         </div>
         <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef} >
