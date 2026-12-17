@@ -3,11 +3,11 @@ import './Business.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 const businesses = [
-  { en: 'Materials', img: '/images/biz-1.png' },
-  { en: 'Components', img: '/images/biz-2.png' },
-  { en: 'General Trading', img: '/images/biz-3.png' },
-  { en: 'Sports Fashion', img: '/images/biz-4.png' },
-  { en: 'Chemical', img: '/images/biz-5.png' },
+  { en: 'Mobility', img: '/images/Business1.png' },
+  { en: 'Construction', img: '/images/Business2.png' },
+  { en: 'Distribution & Logistics', img: '/images/Business3.png' },
+  { en: 'Autonomous Driving', img: '/images/Business4.png' },
+  { en: 'Robotics', img: '/images/Business5.png' },
 ]
 
 const Business = () => {
