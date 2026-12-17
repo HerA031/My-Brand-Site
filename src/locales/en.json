@@ -11,8 +11,8 @@
             "Business",
             "Sustainability",
             "Projects",
-            "Contact",
-            "Newsroom"
+            "Newsroom",
+            "Contact"
         ]
     },
     "hero": {
@@ -20,60 +20,41 @@
             {
                 "eyebrow": "VISION 2030",
                 "title": [
-                    "Building trust through technology,",
-                    "setting tomorrow's standard"
+                    "Leading the era of advanced AI,",
+                    "HL Group moves forward with you."
                 ],
-                "desc": "From materials to finished products, HANGYEOL builds a solid foundation for industry."
+                "desc": "From AI to automation, HL Group stays one step ahead."
             },
             {
                 "eyebrow": "GLOBAL NETWORK",
                 "title": [
-                    "Across 14 countries,",
-                    "one promise of quality"
+                    "Technology reaching across the world,",
+                    "excellence without boundaries."
                 ],
-                "desc": "Wherever we make it, the HANGYEOL standard stays the same."
+                "desc": "Our autonomous driving technology is capturing global attention."
             },
             {
                 "eyebrow": "SUSTAINABILITY",
                 "title": [
-                    "Choosing the right path,",
-                    "building a better future"
+                    "Driving bold changes,",
+                    "enriching the world."
                 ],
-                "desc": "Putting the environment and safety first is the HANGYEOL way."
+                "desc": "We bring innovation to every aspect of how people live, move, and imagine."
             }
         ]
     },
     "about": {
-        "title": ["Innovating the Familiar,","Exploring the Unknown."],
-        "button": "On History →",
+        "title": [
+            "Innovating the Familiar,",
+            "Exploring the Unknown."
+        ],
         "desc": [
             "HL Group laid the foundation for Korea’s heavy industry and",
             "continues to contribute to the advancement of digital industrial technology.",
             "HL enriches the world by driving bold changes",
             "in every aspect of how people live, move, and imagine."
         ],
-        "stats": [
-            {
-                "num": 28,
-                "unit": "yrs",
-                "label": "In business"
-            },
-            {
-                "num": 1200,
-                "unit": "",
-                "label": "Employees"
-            },
-            {
-                "num": 14,
-                "unit": "",
-                "label": "Countries"
-            },
-            {
-                "num": 340,
-                "unit": "B KRW",
-                "label": "Annual revenue"
-            }
-        ]
+        "button": "Our History →"
     },
     "business": {
         "title": "Our Business",
@@ -81,23 +62,23 @@
         "items": [
             {
                 "name": "Mobility",
-                "desc": "We compound our own rubber and plastic materials to set the base quality of every part."
+                "desc": "We develop essential components and advanced electronic technologies for electric vehicles and future mobility."
             },
             {
                 "name": "Construction",
-                "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad."
+                "desc": "We build residential spaces and essential infrastructure, including roads, bridges, and ports."
             },
             {
                 "name": "Distribution & Logistics",
-                "desc": "Our network across 14 countries reliably connects raw materials and finished goods."
+                "desc": "We operate distribution and logistics systems for a wide range of products, from automotive parts to industrial materials."
             },
             {
                 "name": "Autonomous Driving",
-                "desc": "We work with global brands on footwear and apparel, from planning to production."
+                "desc": "We develop advanced driving technologies, from Advanced Driver Assistance Systems (ADAS) to autonomous driving systems."
             },
             {
                 "name": "Robotics",
-                "desc": "We prepare for the next industry with eco-friendly materials and fine chemicals."
+                "desc": "We develop autonomous robots and automated parking systems to improve mobility and space efficiency."
             }
         ]
     },
@@ -105,31 +86,31 @@
         "title": "The right path over the easy one: our pursuit of a better future continues",
         "items": [
             "Social Contribution",
-            "Environment",
+            "Environmental Management",
             "Health & Safety",
-            "Ethics",
-            "Shared Growth",
+            "Sustainable Construction",
+            "Future Innovation",
             "Talent Development"
         ],
         "goTo": "Go to slide {{num}}"
     },
     "projects": {
-        "title": "Key Projects",
-        "link": "View key projects",
-        "button": "Learn more →",
-        "items": [
-            {
-                "name": "North America Plant 2",
-                "meta": "Overseas · 2026",
-                "title": "Faster, closer to our customers",
-                "desc": "Our second production base for the North American market. Local production cut lead times in half."
-            },
-            {
-                "name": "Smart Factory Transition",
-                "meta": "Korea · 2025",
-                "title": "A factory run on data",
-                "desc": "Real-time monitoring on every line at Changwon Plant 1 cut the defect rate by 30%."
-            }
+    "title": "Key Projects",
+    "link": "View key projects",
+    "button": "Learn more →",
+    "items": [
+        {
+            "name": "Smart Factory Solution",
+            "meta": "Overseas · 2026",
+            "title": "Smart Factory & Automation",
+            "desc": "We build smart factories that automate operations and improve production efficiency through software solutions."
+        },
+        {
+            "name": "Autonomous Parking Robot PARKIE",
+            "meta": "Korea · 2025",
+            "title": "Autonomous Parking Robot",
+            "desc": "PARKIE reduces parking time and takes autonomous driving technology a step further."
+        }
         ]
     },
     "recruit": {
@@ -139,12 +120,17 @@
         "contact": "Business Inquiry →"
     },
     "news": {
-        "title": "Newsroom",
-        "link": "View all",
-        "types": {
-            "press": "Press Release",
-            "video": "Videos",
-            "magazine": "Magazine"
+    "title": "Newsroom",
+    "link": "View all",
+    "types": {
+        "press": "Press Release",
+        "video": "Promotional Video",
+        "inside": "News Inside",
+        "social": "Social Media",
+        "story": "Brand Story",
+        "campaign": "Brand Campaign",
+        "tech": "Tech Insight",
+        "sports": "Sports & Culture"
         }
     },
     "footer": {
@@ -158,14 +144,14 @@
             "Contact"
         ],
         "familySites": [
-            "HANGYEOL Materials",
-            "HANGYEOL Mobility",
-            "HANGYEOL Energy",
-            "HANGYEOL Digital"
+            "HL Holdings",
+            "HL Mando",
+            "HL D&I Halla",
+            "HL Klemove"
         ],
-        "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
+        "address": "Sigma Tower, 289 Olympic-ro, Songpa-gu, Seoul · Tel. 02-3434-5123 · Business Reg. No. 125-81-30627",
         "privacy": "Privacy Policy",
         "terms": "Terms of Use",
-        "copy": "© 2026 HANGYEOL. All rights reserved. (Fictional company for class)"
+        "copy": "© 2026 HL GROUP. All rights reserved. (Unofficial redesign for educational purposes)"
     }
 }

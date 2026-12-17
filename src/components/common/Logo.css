@@ -7,5 +7,17 @@
     width: 120px;
     height: auto;
     display: block;
-    filter: drop-shadow(0 0 1px #000);
+    transition: opacity .6s ease-in-out;
+}
+
+.logo .logo1 {
+    opacity: 1;
+}
+
+.logo .logo2 {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    opacity: 0;
 }

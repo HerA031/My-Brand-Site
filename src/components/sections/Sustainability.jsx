@@ -4,12 +4,12 @@ import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 
 const slides = [
-  { img: '/images/sustain-1.jpg' },
-  { img: '/images/sustain-2.jpg' },
-  { img: '/images/sustain-3.jpg' },
-  { img: '/images/project-1.jpg' },
-  { img: '/images/news-1.png' },
-  { img: '/images/news-3.png' },
+  { img: '/images/Sustainability6.png' },
+  { img: '/images/Sustainability2.png' },
+  { img: '/images/Sustainability1.png' },
+  { img: '/images/Sustainability4.png' },
+  { img: '/images/Sustainability5.png' },
+  { img: '/images/Sustainability3.png' },
 ]
 
 const track = [...slides, ...slides]

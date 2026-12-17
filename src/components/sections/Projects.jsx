@@ -4,8 +4,8 @@ import SectionTitle from '../common/SectionTitle'
 import { useTranslation } from 'react-i18next'
 import Button from '../common/Button'
 const projectImage = [
-  { img: '/images/project-1.jpg' },
-  { img: '/images/news-1.png' }
+  { img: '/images/Project1.png' },
+  { img: '/images/Project2.png' }
 ]
 const Projects = () => {
   const { t } = useTranslation()

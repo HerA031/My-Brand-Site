@@ -40,8 +40,7 @@
     background-color: #0000009a;
     color:#fff;
     opacity: 0;
-    transform: opacity .3s;
-    transition: all .3s;
+    transition: opacity .3s;
 }
 .news .cards  li:hover .overlay {
     opacity: 1;
@@ -52,6 +51,7 @@
     justify-content: flex-end;
     gap: 12px;
     margin-top: 30px;
+    
 }
 
 .news .arrows button {

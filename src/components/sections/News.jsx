@@ -4,14 +4,14 @@ import { useTranslation } from 'react-i18next'
 import useLoopSlider from '../../hooks/useLoopSlider'
 import SectionTitle from '../common/SectionTitle'
 const news = [
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
-  { type: 'magazine', img: '/images/news-3.png' },
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
-  { type: 'magazine', img: '/images/news-3.png' },
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
+  { type: 'press', img: '/images/PR1.png' },
+  { type: 'video', img: '/images/PR2.png' },
+  { type: 'inside', img: '/images/PR3.png' },
+  { type: 'social', img: '/images/PR4.png' },
+  { type: 'story', img: '/images/PR5.png' },
+  { type: 'campaign', img: '/images/PR6.png' },
+  { type: 'tech', img: '/images/PR7.png' },
+  { type: 'sports', img: '/images/PR8.png' }
 ]
 const track = [...news, ...news]
 const News = () => {
@@ -48,11 +48,11 @@ const News = () => {
               )
             })}
           </ul>
+        </div>
           <div className="arrows">
             <button type="button" onClick={goPrev} aria-label={t('common.prev')}>←</button>
             <button type="button" onClick={goNext} aria-label={t('common.next')}>→</button>
           </div>
-        </div>
       </div>
     </section>
   )

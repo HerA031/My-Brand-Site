@@ -27,20 +27,22 @@
     object-fit: cover;
 }
 
-.business .cards .text{
+.business .cards .text {
     position: absolute;
     left: 28px;
+    right: 28px;
     bottom: 28px;
 }
-.business .cards .desc{
-    white-space: nowrap;
+
+.business .cards .desc {
+    word-break: keep-all;
     max-height: 0;
     opacity: 0;
-    transition: opacity .4s,max-height 0.4s;
+    transition: opacity .4s, max-height .4s;
 }
 
-.business .cards li.active .desc{
-    max-height: 30px;
+.business .cards li.active .desc {
+    max-height: 100px;
     opacity: 1;
     transition-delay: .2s;
 }
