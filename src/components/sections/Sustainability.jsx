@@ -2,6 +2,8 @@ import React, { useEffect, useState } from 'react'
 import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
+import useLoopSlider from '../../hooks/useLoopSlider'
+import useInView from '../../hooks/useInView.js'
 
 const slides = [
   { img: '/images/Sustainability6.png' },
@@ -17,26 +19,18 @@ const track = [...slides, ...slides]
 const SLIDE_W = 675
 const DELAY = 4000
 
-const getOffset=(index, current)=>{
-  const n = track.length
-  let offset=(index-current+n)%n
-  if(offset > n /2) offset -=n
-
-  return offset
-
-}
-
-
-
 const Sustainability = () => {
-  const [current, setCurrent]=useState(1)
+  const {current, setCurrent, goNext, goPrev, getOffset}=useLoopSlider(track.length)
   const [isPlaying, setIsPlaying]=useState(true)
   const { t } = useTranslation()
   const titles = t('sustain.items', { returnObjects: true })
 
-
-  const goNext = () => setCurrent((prev) => (prev + 1) % track.length)
-  const goPrev = () => setCurrent((prev) => ((prev - 1 + track.length)) % track.length)
+  const [sliderRef, inView] = useInView(0.4)
+  useEffect(() => {
+    if (!isPlaying || !inView) return
+    const timer = setInterval(goPrev, DELAY)
+    return () => clearInterval(timer)
+  }, [isPlaying, inView, current])
 
   const goTo=(index)=>{
     const other = index+ slides.length

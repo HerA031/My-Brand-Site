@@ -73,18 +73,16 @@ const Footer = () => {
           <address>
             {t('footer.address')}
             <br />
-                  T. 02-000-0000 · E. contact@hangyeol.co.kr
+            {t('footer.contact')}
           </address>
-          <div className="policy">
-            <a href="#" className="strong">{t('footer.privacy')}</a>
-            <a href="#" >{t('footer.terms')}</a>
-          </div>
         </div>
         <p className="copy">
           {t('footer.copy')}
         </p>
       </div>
-      <a href="#top" className={showTop? 'top-btn show':'top-btn'}>
+      <a href="#top"
+      onClick={scrollToTop}
+      className={showTop? 'top-btn show':'top-btn'}>
         TOP
       </a>
     </footer>

@@ -6,6 +6,7 @@ const menuIds = ['about', 'business', 'sustain', 'projects', 'contact', 'news']
 
 const Header = () => {
     const [isScrolled, setIsScrolled] = useState(false)
+    const [activeId, setActiveId] = useState('')
     const headerRef = useRef(null)
 
     const { t, i18n } = useTranslation()
@@ -55,11 +56,16 @@ const Header = () => {
                 </h1>
                 <nav>
                     <ul className="gnb">
-                        {menus.map((menu, index) => (
-                            <li key={index}>
-                                <a href={`#${menuIds[index]}`}>{menu}</a>
-                            </li>
-                        ))}
+                        {menus.map((menu, index) => {
+                            const id = menuIds[index]
+                            return (
+                                <li key={id} className={activeId === id ? 'active' : ''}>
+                                    <a href={`#${id}`} onClick={() => setActiveId(id)}>
+                                        {menu}
+                                    </a>
+                                </li>
+                            )
+                        })}
                     </ul>
                 </nav>
                 <div className="lang">
