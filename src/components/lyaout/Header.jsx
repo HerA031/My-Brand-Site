@@ -6,6 +6,7 @@ const menuIds = ['about', 'business', 'sustain', 'projects', 'contact', 'news']
 
 const Header = () => {
     const [isScrolled, setIsScrolled] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
     const [activeId, setActiveId] = useState('')
     const headerRef = useRef(null)
 
@@ -27,6 +28,8 @@ const Header = () => {
             html.classList.remove('lang-fade')
         }, 250)
     }
+
+   
 
     useEffect(() => {
         const headerH = headerRef.current.offsetHeight

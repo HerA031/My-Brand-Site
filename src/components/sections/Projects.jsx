@@ -3,12 +3,13 @@ import './Projects.css'
 import SectionTitle from '../common/SectionTitle'
 import { useTranslation } from 'react-i18next'
 import Button from '../common/Button'
+import useInView from '../../hooks/useInView'
 const projectImage = [
   { img: '/images/Project1.png' },
   { img: '/images/Project2.png' }
 ]
 
-function ProjectRow({ item, reverse, buttonText }) {
+function ProjectRow({ item, reverse, buttonText, img }) {
   const [ref, inView] = useInView(0.3)
   const rowClass = ['row', reverse && 'reverse', inView && 'in-view'].filter(Boolean).join(' ')
   const descList = Array.isArray(item.desc) ? item.desc : [item.desc]
@@ -16,7 +17,7 @@ function ProjectRow({ item, reverse, buttonText }) {
     <div ref={ref} className={rowClass}>
       {/* 이미지 : 제자리에서 opacity만, 마지막(0.9초)에 */}
       <div className="photo reveal fade" style={{ '--delay': '0.9s' }}>
-        <img src="/images/project-1.jpg" alt="" />
+        <img src={img} alt="" />
         <p>{item.name} <small>{item.meta}</small></p>
       </div>
       <div className="desc">
@@ -52,18 +53,11 @@ const Projects = () => {
           linkClass='sm'
         />
         {projects.map((item, index) => (
-          <div key={index} className={index % 2 == 1 ? 'row reverse' : 'row'}>
-            <div className="photo">
-              <img src={projectImage[index].img} alt={item.name} />
-              <p>{item.name} <small>{item.meta}</small></p>
-            </div>
-            <div className="desc">
-              <h3>{item.title}</h3>
-              <p>{item.desc}</p>
-              <Button>{t('projects.button')}</Button>
-            </div>
-
-          </div>
+          <ProjectRow key={index} 
+          item={item} 
+          reverse={index % 2 === 1} 
+          buttonText={t('projects.button')} 
+          img={projectImage[index].img}/>
         ))}
       </div>
     </section>
