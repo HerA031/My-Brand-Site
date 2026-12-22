@@ -126,3 +126,17 @@
     font-size: 13px;
     font-weight: 700;
 }
+
+@keyframes scroll-up {
+    from {
+        transform: translateY(5px);
+    }
+    to {
+        transform: translateY(-5px);
+    }
+}
+
+.hero .scroll span {
+    display: inline-block;
+    animation: scroll-up 1s alternate infinite linear;
+}

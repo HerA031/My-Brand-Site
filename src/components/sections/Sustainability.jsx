@@ -39,16 +39,6 @@ const Sustainability = () => {
     setCurrent(near)
   }
 
-
-  useEffect(()=>{
-    if(!isPlaying) return
-
-    const timer = setInterval(goPrev,DELAY)
-
-    return ()=>clearInterval(timer)
-
-  },[isPlaying,current])
-
   return (
     <section className='section sustain' id="sustain">
       <div className="inner">
@@ -57,7 +47,7 @@ const Sustainability = () => {
           eyebrow="Sustainability"
           title={t('sustain.title', { returnObjects: true })}
         />
-        <div className="slider">
+        <div className="slider" ref={sliderRef}>
           <ul className="slides">
             {track.map((slide, index) => {
               const offset = getOffset(index, current)
