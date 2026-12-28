@@ -59,8 +59,8 @@ const Hero = () => {
             onClick={()=>setIsPlaying(!isPlaying)}
             aria-label={isPlaying ? t('common.pause'):t('common.play')}
             >{isPlaying? '❚❚' : '▶' }</button>
-            <button type='button' onClick={goPrev} aria-level={t('common.prev')}> ‹ </button>
-            <button type='button' onClick={goNext} aria-level={t('common.next')}> › </button>
+            <button type='button' onClick={goPrev} aria-label={t('common.prev')}> ‹ </button>
+            <button type='button' onClick={goNext} aria-label={t('common.next')}> › </button>
           </div>
           <div className="scroll">SCROLL <span>↓</span></div>
         </div>

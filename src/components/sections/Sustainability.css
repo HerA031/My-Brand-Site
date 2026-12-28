@@ -140,7 +140,7 @@
         font-size: 18px;
     }
 
-    .sustain .pagination {
+    .sustain .pagenation {
         top: auto;
         bottom: 0;
         right: auto;
@@ -149,7 +149,7 @@
         gap: 20px;
     }
 
-    .sustain .pagination .dot.active::after {
+    .sustain .pagenation .dot.active::after {
         inset: -8px;
         border-width: 2px;
     }
@@ -162,7 +162,7 @@
         font-size: 18px;
     }
 
-    .sustain .pagination .dot {
+    .sustain .pagenation .dot {
         width: 5px;
         height: 5px;
     }
@@ -215,7 +215,7 @@
         font-size: 12px;
     }
 
-    .sustain .pagination {
+    .sustain .pagenation {
         position: static;
         transform: translateX(0);
     }
