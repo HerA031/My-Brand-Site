@@ -16,22 +16,22 @@ function ProjectRow({ item, reverse, buttonText, img }) {
   return (
     <div ref={ref} className={rowClass}>
       {/* 이미지 : 제자리에서 opacity만, 마지막(0.9초)에 */}
-      <div className="photo reveal fade" style={{ '--delay': '0.9s' }}>
+      <div className="photo reveal grow" style={{ '--delay': '0.3s' }}>
         <img src={img} alt="" />
         <p>{item.name} <small>{item.meta}</small></p>
       </div>
       <div className="desc">
-        <h3 className="reveal">{item.title}</h3>
+        <h3 className="reveal" style={{ '--delay': '1.6s' }}>{item.title}</h3>
         <div className="desc-wrap">
 
           {descList.map((line, i) => (
-            <p key={i} className="reveal" style={{ '--delay': `${0.3 + i * 0.1}s` }}>
+            <p key={i} className="reveal" style={{ '--delay': `${1.8 + i * 0.1}s` }}>
               {line}
             </p>
           ))}
         </div>
         {/* 버튼은 hover transition이 있어서 div로 감싸서 등장 */}
-        <div className="reveal" style={{ '--delay': '0.6s' }}>
+        <div className="reveal" style={{ '--delay': '2s' }}>
           <Button>{buttonText}</Button>
         </div>
       </div>

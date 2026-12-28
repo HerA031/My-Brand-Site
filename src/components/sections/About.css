@@ -46,3 +46,41 @@
 .about .stats .label {
 color: #6b6b6b;
 } */
+
+@media (max-width: 1024px) {
+    .about .top {
+        gap: 10px;
+    }
+
+    .about .top > * {
+        flex: 1;
+    }
+
+    .about .desc {
+        max-width: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .about .top {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .about .top > * {
+        flex: none;
+    }
+
+    .about .desc {
+        padding: 0;
+    }
+
+    .about .about-img {
+        width: 100%;
+        margin-top: 32px;
+    }
+
+    .about .about-img img {
+        width: 100%;
+    }
+}
