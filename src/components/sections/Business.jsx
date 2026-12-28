@@ -29,6 +29,7 @@ const Business = () => {
             <li 
             className={index==activeIndex? 'active':''}
             onMouseEnter={()=>setActiveIndex(index)}
+            onClick={() => setActiveIndex(index)}
             key={item.en}>
               <img src={item.img} alt={item.en} />
                 <span className="num">
